@@ -1,0 +1,5 @@
+{
+  "name": "warp-speed",
+  "owner": { "name": "Nils Rasmusson" },
+  "plugins": [{ "name": "warp-speed", "source": "./" }]
+}

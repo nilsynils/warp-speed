@@ -1,0 +1,1 @@
+{ "name": "warp-speed", "version": "0.2.0", "description": "A deep-space dark theme with an animated jump-to-lightspeed starfield that turns red the harder Claude works.", "types": "./types/index.d.ts" }
